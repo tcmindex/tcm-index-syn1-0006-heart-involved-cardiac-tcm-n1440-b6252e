@@ -1,0 +1,354 @@
+{
+  "domain": "Syndrome",
+  "folder_name": "Syn1_0006_心系病证__累及心_N1440",
+  "dimension": "病证大类×累及脏腑",
+  "draft_title": "基于中医证候演化网络与计量学的【心系病证—累及心】类1440个证候辨治规律横向统计综述",
+  "sample_size_N": 1440,
+  "top_core_symptoms": [
+    {
+      "symptom": "心悸怔忡",
+      "freq": 589,
+      "pct": 40.9
+    },
+    {
+      "symptom": "失眠多梦",
+      "freq": 300,
+      "pct": 20.8
+    },
+    {
+      "symptom": "心烦失眠",
+      "freq": 200,
+      "pct": 13.9
+    },
+    {
+      "symptom": "五心烦热",
+      "freq": 121,
+      "pct": 8.4
+    },
+    {
+      "symptom": "气短乏力",
+      "freq": 117,
+      "pct": 8.1
+    },
+    {
+      "symptom": "口舌生疮",
+      "freq": 114,
+      "pct": 7.9
+    },
+    {
+      "symptom": "畏寒肢冷",
+      "freq": 100,
+      "pct": 6.9
+    },
+    {
+      "symptom": "心烦不寐",
+      "freq": 80,
+      "pct": 5.6
+    },
+    {
+      "symptom": "神疲乏力",
+      "freq": 68,
+      "pct": 4.7
+    },
+    {
+      "symptom": "心烦失眠，甚则狂躁谵语",
+      "freq": 67,
+      "pct": 4.7
+    },
+    {
+      "symptom": "口干咽燥",
+      "freq": 57,
+      "pct": 4.0
+    },
+    {
+      "symptom": "头晕目眩",
+      "freq": 45,
+      "pct": 3.1
+    }
+  ],
+  "top_formulas": [
+    {
+      "formula": "天王补心丹",
+      "freq": 206,
+      "pct": 14.3
+    },
+    {
+      "formula": "黄连阿胶汤",
+      "freq": 173,
+      "pct": 12.0
+    },
+    {
+      "formula": "朱砂安神丸",
+      "freq": 150,
+      "pct": 10.4
+    },
+    {
+      "formula": "黄连温胆汤",
+      "freq": 148,
+      "pct": 10.3
+    },
+    {
+      "formula": "清心莲子饮",
+      "freq": 145,
+      "pct": 10.1
+    },
+    {
+      "formula": "归脾汤",
+      "freq": 139,
+      "pct": 9.7
+    },
+    {
+      "formula": "导赤散",
+      "freq": 138,
+      "pct": 9.6
+    },
+    {
+      "formula": "酸枣仁汤",
+      "freq": 110,
+      "pct": 7.6
+    },
+    {
+      "formula": "炙甘草汤",
+      "freq": 100,
+      "pct": 6.9
+    },
+    {
+      "formula": "泻心汤",
+      "freq": 91,
+      "pct": 6.3
+    },
+    {
+      "formula": "温胆汤",
+      "freq": 89,
+      "pct": 6.2
+    },
+    {
+      "formula": "养心汤",
+      "freq": 83,
+      "pct": 5.8
+    }
+  ],
+  "top_herbs": [
+    {
+      "herb": "黄连",
+      "freq": 771,
+      "pct": 53.5
+    },
+    {
+      "herb": "酸枣仁",
+      "freq": 630,
+      "pct": 43.8
+    },
+    {
+      "herb": "生地黄",
+      "freq": 628,
+      "pct": 43.6
+    },
+    {
+      "herb": "麦冬",
+      "freq": 559,
+      "pct": 38.8
+    },
+    {
+      "herb": "远志",
+      "freq": 515,
+      "pct": 35.8
+    },
+    {
+      "herb": "茯苓",
+      "freq": 487,
+      "pct": 33.8
+    },
+    {
+      "herb": "黄芩",
+      "freq": 436,
+      "pct": 30.3
+    },
+    {
+      "herb": "人参",
+      "freq": 396,
+      "pct": 27.5
+    },
+    {
+      "herb": "丹参",
+      "freq": 369,
+      "pct": 25.6
+    },
+    {
+      "herb": "石菖蒲",
+      "freq": 331,
+      "pct": 23.0
+    },
+    {
+      "herb": "五味子",
+      "freq": 317,
+      "pct": 22.0
+    },
+    {
+      "herb": "玄参",
+      "freq": 315,
+      "pct": 21.9
+    },
+    {
+      "herb": "栀子",
+      "freq": 310,
+      "pct": 21.5
+    },
+    {
+      "herb": "炙甘草",
+      "freq": 294,
+      "pct": 20.4
+    },
+    {
+      "herb": "当归",
+      "freq": 275,
+      "pct": 19.1
+    }
+  ],
+  "top_transmission_targets": [
+    {
+      "target_syndrome": "心肾不交证",
+      "freq": 277,
+      "pct": 19.2
+    },
+    {
+      "target_syndrome": "气阴两虚证",
+      "freq": 203,
+      "pct": 14.1
+    },
+    {
+      "target_syndrome": "心血瘀阻证",
+      "freq": 177,
+      "pct": 12.3
+    },
+    {
+      "target_syndrome": "心脾两虚证",
+      "freq": 142,
+      "pct": 9.9
+    },
+    {
+      "target_syndrome": "心阳暴脱证",
+      "freq": 141,
+      "pct": 9.8
+    },
+    {
+      "target_syndrome": "心脉瘀阻证",
+      "freq": 108,
+      "pct": 7.5
+    },
+    {
+      "target_syndrome": "心阳虚衰证",
+      "freq": 52,
+      "pct": 3.6
+    },
+    {
+      "target_syndrome": "痰热扰心证",
+      "freq": 48,
+      "pct": 3.3
+    },
+    {
+      "target_syndrome": "痰火扰心证",
+      "freq": 45,
+      "pct": 3.1
+    },
+    {
+      "target_syndrome": "心肾阳虚，水气凌心证",
+      "freq": 42,
+      "pct": 2.9
+    }
+  ],
+  "top_confounding_syndromes": [
+    {
+      "syndrome": "心肾不交证",
+      "freq": 336,
+      "pct": 23.3
+    },
+    {
+      "syndrome": "心脾两虚证",
+      "freq": 332,
+      "pct": 23.1
+    },
+    {
+      "syndrome": "痰火扰心证",
+      "freq": 231,
+      "pct": 16.0
+    },
+    {
+      "syndrome": "心火亢盛证",
+      "freq": 191,
+      "pct": 13.3
+    },
+    {
+      "syndrome": "心血瘀阻证",
+      "freq": 167,
+      "pct": 11.6
+    },
+    {
+      "syndrome": "心血虚证",
+      "freq": 149,
+      "pct": 10.3
+    },
+    {
+      "syndrome": "心阴虚证",
+      "freq": 148,
+      "pct": 10.3
+    },
+    {
+      "syndrome": "痰热扰心证",
+      "freq": 144,
+      "pct": 10.0
+    }
+  ],
+  "top_acupoints": [
+    {
+      "acupoint": "神门",
+      "freq": 1616,
+      "pct": 112.2
+    },
+    {
+      "acupoint": "心俞",
+      "freq": 1533,
+      "pct": 106.5
+    },
+    {
+      "acupoint": "内关",
+      "freq": 1464,
+      "pct": 101.7
+    },
+    {
+      "acupoint": "涌泉",
+      "freq": 1254,
+      "pct": 87.1
+    },
+    {
+      "acupoint": "膻中",
+      "freq": 1078,
+      "pct": 74.9
+    },
+    {
+      "acupoint": "足三里",
+      "freq": 984,
+      "pct": 68.3
+    },
+    {
+      "acupoint": "三阴交",
+      "freq": 918,
+      "pct": 63.7
+    },
+    {
+      "acupoint": "太溪",
+      "freq": 606,
+      "pct": 42.1
+    },
+    {
+      "acupoint": "脾俞",
+      "freq": 528,
+      "pct": 36.7
+    },
+    {
+      "acupoint": "心",
+      "freq": 436,
+      "pct": 30.3
+    }
+  ]
+}

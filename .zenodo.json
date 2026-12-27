@@ -1,0 +1,29 @@
+{
+  "title": "A Cross-Sectional Statistical Review of 1440 Heart-Involved Cardiac TCM Syndromes Based on Syndrome Evolution Network and Econometric Analysis",
+  "upload_type": "dataset",
+  "description": "TCM Index structured review topic tcm-paper-syn1-0006-heart-involved-cardiac-tcm-n1440-b6252e (domain=syndrome, N=1440). Aggregate-only bibliometric statistics; no patient-level data.",
+  "creators": [
+    {
+      "name": "TRANSCEND DATA LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "traditional-chinese-medicine",
+    "syndrome",
+    "computational-tcm",
+    "bibliometrics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.57967/hf/12804",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25631330",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ]
+}

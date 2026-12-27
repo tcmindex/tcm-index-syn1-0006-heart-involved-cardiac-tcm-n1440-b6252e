@@ -1,0 +1,117 @@
+{
+  "cluster_id": "Syn1_0006_心系病证__累及心_N1440",
+  "domain": "Syndrome",
+  "sample_size_N": 1440,
+  "supported_languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "fr",
+    "es"
+  ],
+  "locales": {
+    "zh-CN": {
+      "seo_title": "心系病证累及心1440证候辨治规律横向统计综述与配伍",
+      "seo_description": "基于1440个心系病证（累及心）证候的计量学横向统计：核心症状以心悸怔忡（40.9%）、失眠多梦（20.8%）居首；高频方剂为天王补心丹（14.3%）、黄连阿胶汤（12.0%）；黄连（53.5%）、酸枣仁（43.8%）、生地黄（43.6%）为核心药材；证候演化多向心肾不交证（19.2%）与气阴两虚证（14.1%）传变，为科研与临床辨治提供数据支撑。",
+      "seo_keywords": [
+        "心系病证",
+        "累及心证候",
+        "证候演化网络",
+        "计量学统计",
+        "天王补心丹",
+        "黄连阿胶汤",
+        "心肾不交证",
+        "中医辨治规律"
+      ],
+      "paper_title": "基于中医证候演化网络与计量学的心系病证—累及心类1440个证候辨治规律横向统计综述",
+      "summary": "本研究以1440个心系病证（累及心）证候为样本，采用证候演化网络与计量学方法开展横向统计综述。症状维度上，心悸怔忡（589例，40.9%）、失眠多梦（300例，20.8%）、心烦失眠（200例，13.9%）构成核心症候群。方剂维度以天王补心丹（206次，14.3%）、黄连阿胶汤（173次，12.0%）、朱砂安神丸（150次，10.4%）为主。药材层面黄连（771次，53.5%）、酸枣仁（630次，43.8%）、生地黄（628次，43.6%）使用频次最高。证候传变以心肾不交证（277例，19.2%）、气阴两虚证（203例，14.1%）、心血瘀阻证（177例，12.3%）为主要方向，兼夹证以心肾不交证（23.3%）与心脾两虚证（23.1%）多见。针灸取穴以神门（1616次）、心俞（1533次）、内关（1464次）为核心。结果系统揭示了心系病证'心火亢盛—阴虚火旺—心肾不交'的演化主线与清心滋阴、养血安神的配伍规律。",
+      "methodology_note": "采用病证大类×累及脏腑的多维正交分组策略，对1440个证候样本按症状、方剂、药材、传变靶证、兼夹证及腧穴六个维度进行频次与构成比计量统计，结合证候演化网络模型刻画证型间传变路径，通过横向对比揭示心系病证的辨治规律与配伍特征。"
+    },
+    "zh-TW": {
+      "seo_title": "心繫病證累及心1440證候辨治規律橫向統計綜述與配伍",
+      "seo_description": "基於1440個心繫病證（累及心）證候的計量學橫向統計：核心症狀以心悸怔忡（40.9%）、失眠多夢（20.8%）居首；高頻方劑為天王補心丹（14.3%）、黃連阿膠湯（12.0%）；黃連（53.5%）、酸棗仁（43.8%）、生地黃（43.6%）為核心藥材；證候演化多向心腎不交證（19.2%）與氣陰兩虛證（14.1%）傳變，為科研與臨床辨治提供資料支撐。",
+      "seo_keywords": [
+        "心繫病證",
+        "累及心證候",
+        "證候演化網路",
+        "計量學統計",
+        "天王補心丹",
+        "黃連阿膠湯",
+        "心腎不交證",
+        "中醫辨治規律"
+      ],
+      "paper_title": "基於中醫證候演化網路與計量學的心繫病證—累及心類1440個證候辨治規律橫向統計綜述",
+      "summary": "本研究以1440個心繫病證（累及心）證候為樣本，採用證候演化網路與計量學方法開展橫向統計綜述。症狀維度上，心悸怔忡（589例，40.9%）、失眠多夢（300例，20.8%）、心煩失眠（200例，13.9%）構成核心症候群。方劑維度以天王補心丹（206次，14.3%）、黃連阿膠湯（173次，12.0%）、硃砂安神丸（150次，10.4%）為主。藥材層面黃連（771次，53.5%）、酸棗仁（630次，43.8%）、生地黃（628次，43.6%）使用頻次最高。證候傳變以心腎不交證（277例，19.2%）、氣陰兩虛證（203例，14.1%）、心血瘀阻證（177例，12.3%）為主要方向，兼夾證以心腎不交證（23.3%）與心脾兩虛證（23.1%）多見。針灸取穴以神門（1616次）、心俞（1533次）、內關（1464次）為核心。結果系統揭示了心繫病證'心火亢盛—陰虛火旺—心腎不交'的演化主線與清心滋陰、養血安神的配伍規律。",
+      "methodology_note": "採用病證大類×累及臟腑的多維正交分組策略，對1440個證候樣本按症狀、方劑、藥材、傳變靶證、兼夾證及腧穴六個維度進行頻次與構成比計量統計，結合證候演化網路模型刻畫證型間傳變路徑，透過橫向對比揭示心繫病證的辨治規律與配伍特徵。"
+    },
+    "en": {
+      "seo_title": "Heart-Involved Cardiac TCM Syndromes (N=1440): Statistical Review & Formula Patterns",
+      "seo_description": "A quantitative cross-sectional review of 1440 TCM cardiac syndromes involving the heart: palpitations (40.9%) and insomnia (20.8%) dominate symptoms; Tianwang Buxin Dan (14.3%) and Huanglian Ejiao Tang (12.0%) lead formulas; Coptis (53.5%), Ziziphus seed (43.8%), Rehmannia (43.6%) are top herbs; patterns evolve toward Heart-Kidney Disharmony (19.2%) and Qi-Yin Deficiency (14.1%).",
+      "seo_keywords": [
+        "TCM cardiac syndromes",
+        "heart-involved patterns",
+        "syndrome evolution network",
+        "Tianwang Buxin Dan",
+        "Huanglian Ejiao Tang",
+        "Heart-Kidney Disharmony",
+        "herbal compatibility rules",
+        "quantitative TCM review"
+      ],
+      "paper_title": "A Cross-Sectional Statistical Review of 1440 Heart-Involved Cardiac TCM Syndromes Based on Syndrome Evolution Network and Econometric Analysis",
+      "summary": "This study analyzes 1440 TCM cardiac syndromes involving the heart using a syndrome evolution network and econometric approach. Symptom analysis identifies palpitations (589 cases, 40.9%), insomnia with vivid dreams (300, 20.8%), and irritability-insomnia (200, 13.9%) as core manifestations. Formula frequency ranks Tianwang Buxin Dan (206, 14.3%), Huanglian Ejiao Tang (173, 12.0%), and Zhusha Anshen Wan (150, 10.4%) highest. Herbal analysis shows Coptis (771, 53.5%), Ziziphus seed (630, 43.8%), and Rehmannia (628, 43.6%) as dominant. Syndrome transmission primarily targets Heart-Kidney Disharmony (277, 19.2%), Qi-Yin Deficiency (203, 14.1%), and Heart-Blood Stasis (177, 12.3%). Acupoint usage centers on Shenmen (1616), Xinshu (1533), and Neiguan (1464). Findings reveal the evolutionary axis of 'heart fire excess—yin deficiency with fire—heart-kidney disharmony' and the compatibility logic of clearing heart fire while nourishing yin and calming the spirit.",
+      "methodology_note": "A multi-dimensional orthogonal grouping strategy (disease category × affected organ) was applied to 1440 syndrome samples. Frequency and proportion statistics were computed across six dimensions—symptoms, formulas, herbs, transmission targets, confounding syndromes, and acupoints—integrated with a syndrome evolution network model to map transmission pathways and characterize prescription patterns."
+    },
+    "ja": {
+      "seo_title": "心系病証・心累及1440証候の辨治規律横断統計レビューと配伍",
+      "seo_description": "心を累及する心系病証1440証候の計量学的横断統計：核心症状は心悸怔忡（40.9%）、不眠多夢（20.8%）が上位。高頻度方剤は天王補心丹（14.3%）、黄連阿膠湯（12.0%）。黄連（53.5%）、酸棗仁（43.8%）、生地黄（43.6%）が主要生薬。証候伝変は心腎不交証（19.2%）、気陰両虚証（14.1%）が主方向。科研と臨床辨治にデータ基盤を提供。",
+      "seo_keywords": [
+        "心系病証",
+        "心累及証候",
+        "証候演化ネットワーク",
+        "計量学統計",
+        "天王補心丹",
+        "黄連阿膠湯",
+        "心腎不交証",
+        "中医辨治規律"
+      ],
+      "paper_title": "中医証候演化ネットワークと計量学に基づく心系病証—心累及類1440証候の辨治規律横断統計レビュー",
+      "summary": "本研究は心を累及する心系病証1440証候をサンプルとし、証候演化ネットワークと計量学手法により横断統計レビューを実施した。症状次元では心悸怔忡（589例、40.9%）、不眠多夢（300例、20.8%）、心煩不眠（200例、13.9%）が核心症候群を構成。方剤次元は天王補心丹（206回、14.3%）、黄連阿膠湯（173回、12.0%）、朱砂安神丸（150回、10.4%）が主。生薬では黄連（771回、53.5%）、酸棗仁（630回、43.8%）、生地黄（628回、43.6%）が最多。証候伝変は心腎不交証（277例、19.2%）、気陰両虚証（203例、14.1%）、心血瘀阻証（177例、12.3%）が主要方向。針灸取穴は神門（1616回）、心兪（1533回）、内関（1464回）が核心。心火亢盛—陰虚火旺—心腎不交の演化主線と清心滋陰・養血安神の配伍規律を系統的に解明した。",
+      "methodology_note": "病証大類×累及臓腑の多次元直交グループ化戦略を採用し、1440証候サンプルを症状・方剤・生薬・伝変標的証・兼夾証・腧穴の6次元で頻度と構成比を計量統計。証候演化ネットワークモデルと組み合わせ、伝変経路を描写し心系病証の辨治規律と配伍特徴を解明した。"
+    },
+    "fr": {
+      "seo_title": "Syndromes cardiaques impliquant le cœur (N=1440) : revue statistique et règles de composition",
+      "seo_description": "Revue transversale quantitative de 1440 syndromes de MTC cardiaques impliquant le cœur : palpitations (40,9 %) et insomnie (20,8 %) dominent ; Tianwang Buxin Dan (14,3 %) et Huanglian Ejiao Tang (12,0 %) mènent les formules ; Coptis (53,5 %), graine de Ziziphus (43,8 %), Rehmannia (43,6 %) sont les plantes clés ; évolution vers Disharmonie Cœur-Rein (19,2 %) et Déficience Qi-Yin (14,1 %).",
+      "seo_keywords": [
+        "syndromes cardiaques MTC",
+        "syndromes impliquant le cœur",
+        "réseau d'évolution des syndromes",
+        "Tianwang Buxin Dan",
+        "Huanglian Ejiao Tang",
+        "Disharmonie Cœur-Rein",
+        "règles de composition phytothérapeutique",
+        "revue quantitative MTC"
+      ],
+      "paper_title": "Revue statistique transversale de 1440 syndromes cardiaques de MTC impliquant le cœur, fondée sur le réseau d'évolution des syndromes et l'analyse économétrique",
+      "summary": "Cette étude analyse 1440 syndromes cardiaques de MTC impliquant le cœur via un réseau d'évolution des syndromes et une approche économétrique. Les palpitations (589 cas, 40,9 %), l'insomnie avec rêves (300, 20,8 %) et l'irritabilité-insomnie (200, 13,9 %) constituent le noyau symptomatique. Les formules dominantes sont Tianwang Buxin Dan (206, 14,3 %), Huanglian Ejiao Tang (173, 12,0 %) et Zhusha Anshen Wan (150, 10,4 %). Coptis (771, 53,5 %), graine de Ziziphus (630, 43,8 %) et Rehmannia (628, 43,6 %) sont les plantes les plus fréquentes. La transmission cible principalement la Disharmonie Cœur-Rein (277, 19,2 %), la Déficience Qi-Yin (203, 14,1 %) et la Stase de Sang du Cœur (177, 12,3 %). Les points d'acupuncture clés sont Shenmen (1616), Xinshu (1533) et Neiguan (1464). Les résultats révèlent l'axe évolutif « feu du cœur — vide de yin avec feu — disharmonie Cœur-Rein » et la logique de composition associant clarification du feu et nourriture du yin.",
+      "methodology_note": "Une stratégie de groupement orthogonal multidimensionnel (catégorie de maladie × organe atteint) a été appliquée à 1440 échantillons de syndromes. Les fréquences et proportions ont été calculées selon six dimensions — symptômes, formules, plantes, cibles de transmission, syndromes confondants et points d'acupuncture — intégrées à un modèle de réseau d'évolution des syndromes pour cartographier les voies de transmission."
+    },
+    "es": {
+      "seo_title": "Síndromes cardíacos con afectación del corazón (N=1440): revisión estadística y patrones de fórmulas",
+      "seo_description": "Revisión transversal cuantitativa de 1440 síndromes de MTC cardíacos con afectación del corazón: palpitaciones (40,9 %) e insomnio (20,8 %) dominan; Tianwang Buxin Dan (14,3 %) y Huanglian Ejiao Tang (12,0 %) lideran las fórmulas; Coptis (53,5 %), semilla de Ziziphus (43,8 %), Rehmannia (43,6 %) son las hierbas clave; evolución hacia Desarmonía Corazón-Riñón (19,2 %) y Deficiencia Qi-Yin (14,1 %).",
+      "seo_keywords": [
+        "síndromes cardíacos MTC",
+        "afectación del corazón",
+        "red de evolución de síndromes",
+        "Tianwang Buxin Dan",
+        "Huanglian Ejiao Tang",
+        "Desarmonía Corazón-Riñón",
+        "reglas de compatibilidad herbal",
+        "revisión cuantitativa MTC"
+      ],
+      "paper_title": "Revisión estadística transversal de 1440 síndromes cardíacos de MTC con afectación del corazón, basada en la red de evolución de síndromes y el análisis econométrico",
+      "summary": "Este estudio analiza 1440 síndromes cardíacos de MTC con afectación del corazón mediante una red de evolución de síndromes y un enfoque econométrico. Las palpitaciones (589 casos, 40,9 %), el insomnio con sueños vívidos (300, 20,8 %) y la irritabilidad-insomnio (200, 13,9 %) constituyen el núcleo sintomático. Las fórmulas dominantes son Tianwang Buxin Dan (206, 14,3 %), Huanglian Ejiao Tang (173, 12,0 %) y Zhusha Anshen Wan (150, 10,4 %). Coptis (771, 53,5 %), semilla de Ziziphus (630, 43,8 %) y Rehmannia (628, 43,6 %) son las hierbas más frecuentes. La transmisión apunta principalmente a la Desarmonía Corazón-Riñón (277, 19,2 %), la Deficiencia Qi-Yin (203, 14,1 %) y la Estasis de Sangre del Corazón (177, 12,3 %). Los puntos de acupuntura clave son Shenmen (1616), Xinshu (1533) y Neiguan (1464). Los resultados revelan el eje evolutivo «fuego del corazón — deficiencia de yin con fuego — desarmonía Corazón-Riñón» y la lógica de composición que combina la clarificación del fuego con la nutrición del yin.",
+      "methodology_note": "Se aplicó una estrategia de agrupación ortogonal multidimensional (categoría de enfermedad × órgano afectado) a 1440 muestras de síndromes. Se calcularon frecuencias y proporciones en seis dimensiones —síntomas, fórmulas, hierbas, objetivos de transmisión, síndromes confusos y puntos de acupuntura— integradas con un modelo de red de evolución de síndromes para mapear las vías de transmisión."
+    }
+  }
+}
